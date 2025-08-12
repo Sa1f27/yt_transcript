@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Sa1f27/yt_transcript.git
+git push -u origin main
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary and output files
+youtube_transcript.txt
+temp_*.mp3
+temp_downloaded_audio.*
