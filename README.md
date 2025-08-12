@@ -24,7 +24,7 @@ Before you begin, ensure you have the following installed on your system:
 1.  **Clone the repository:**
 
     ```sh
-    git clone <your-repository-url>
+    git clone https://github.com/Sa1f27/yt_transcript.git
     cd yt-transcript
     ```
 
@@ -32,7 +32,7 @@ Before you begin, ensure you have the following installed on your system:
 
     ```sh
     python -m venv venv
-    source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
+    venv/scripts/activate  # On Windows, use `venv\Scripts\activate`
     ```
 
 3.  **Install the required Python packages:**
